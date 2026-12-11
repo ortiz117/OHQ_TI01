@@ -1,0 +1,25 @@
+id_participante,genero,edad,trabaja,beca,promedio_general,preguntas_contestadas,felicidad,z,percentil,lugar,nivel
+P13,Masculino,21,No,Si,86.0,29,5.172,2.202,100.0,1,Muy feliz
+P10,Masculino,21,Si,Si,90.0,29,4.828,1.666,95.833,2,Bastante feliz
+P21,Masculino,21,No,Si,97.0,29,4.345,0.915,91.667,3,Bastante feliz
+P15,Masculino,24,Si,Si,,28,4.214,0.712,87.5,4,Bastante feliz
+P20,Masculino,21,No,No,85.0,28,4.179,0.657,83.333,5,Bastante feliz
+P05,Femenino,21,Si,Si,90.0,29,4.172,0.647,77.083,6,Bastante feliz
+P14,Masculino,21,Si,Si,90.0,29,4.172,0.647,77.083,6,Bastante feliz
+P03,Masculino,24,No,Si,89.0,29,4.069,0.486,68.75,8,Bastante feliz
+P06,Masculino,22,No,Si,91.0,29,4.069,0.486,68.75,8,Bastante feliz
+P19,Masculino,22,Si,No,90.0,29,4.034,0.433,62.5,10,Bastante feliz
+P23,Masculino,23,No,No,85.0,29,4.0,0.379,58.333,11,Moderadamente feliz
+P04,Femenino,22,No,Si,100.0,29,3.931,0.272,54.167,12,Ni feliz ni infeliz
+P18,Masculino,23,Si,Si,85.0,29,3.862,0.164,50.0,13,Ni feliz ni infeliz
+P08,Femenino,21,No,Si,96.0,29,3.586,-0.265,43.75,14,Ni feliz ni infeliz
+P17,Masculino,21,Si,Si,85.0,29,3.586,-0.265,43.75,14,Ni feliz ni infeliz
+P24,Femenino,21,No,Si,95.0,29,3.552,-0.318,37.5,16,Ni feliz ni infeliz
+P12,Masculino,21,Si,No,87.0,29,3.483,-0.425,33.333,17,Ni feliz ni infeliz
+P22,Femenino,21,No,Si,95.0,29,3.379,-0.586,29.167,18,Ni feliz ni infeliz
+P02,Masculino,27,Si,Si,89.0,29,3.276,-0.747,25.0,19,Ni feliz ni infeliz
+P16,Masculino,21,No,No,85.0,29,3.241,-0.801,20.833,20,Ni feliz ni infeliz
+P07,Masculino,21,No,Si,85.0,29,2.897,-1.337,16.667,21,Algo infeliz
+P01,Femenino,20,No,No,90.0,29,2.793,-1.498,12.5,22,Algo infeliz
+P09,Masculino,22,Si,Si,84.0,29,2.655,-1.712,6.25,23,Algo infeliz
+P11,Masculino,21,No,No,85.0,29,2.655,-1.712,6.25,23,Algo infeliz

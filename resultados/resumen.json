@@ -1,0 +1,147 @@
+{
+  "grupo": {
+    "personas": 24,
+    "media": 3.7563115763546797,
+    "mediana": 3.896551724137931,
+    "varianza": 0.41357738343618483,
+    "desviacion_estandar": 0.6430998238502207,
+    "minimo": 2.6551724137931036,
+    "maximo": 5.172413793103448,
+    "cuartil_1": 3.353448275862069,
+    "cuartil_3": 4.172413793103448,
+    "ic95_inferior": 3.484754336977281,
+    "ic95_superior": 4.027868815732078,
+    "shapiro_p": 0.4698180946570324
+  },
+  "comparado_con_4.0": {
+    "t": -1.8563596879268804,
+    "p": 0.07625870125369606,
+    "diferencia": -0.24368842364532028
+  },
+  "comparado_con_3.5": {
+    "t": 1.9525198233722387,
+    "p": 0.06315217410370824,
+    "diferencia": 0.2563115763546797
+  },
+  "confiabilidad": {
+    "alfa_cronbach": 0.8964426944624966,
+    "personas_con_todo_contestado": 22,
+    "error_de_medida": 0.20695158723697243,
+    "diferencia_minima_entre_personas": 0.5736405331933236
+  },
+  "parejas": {
+    "total": 276,
+    "con_diferencia_real": 163
+  },
+  "comparacion_grupos": [
+    {
+      "variable": "genero",
+      "grupo_a": "Femenino",
+      "n_a": 6,
+      "media_a": 3.569,
+      "grupo_b": "Masculino",
+      "n_b": 18,
+      "media_b": 3.8188,
+      "diferencia": -0.2498,
+      "p_welch": 0.3429,
+      "p_mann_whitney": 0.3677,
+      "g_hedges": -0.3723
+    },
+    {
+      "variable": "trabaja",
+      "grupo_a": "Si",
+      "n_a": 10,
+      "media_a": 3.8283,
+      "grupo_b": "No",
+      "n_b": 14,
+      "media_b": 3.7049,
+      "diferencia": 0.1235,
+      "p_welch": 0.6462,
+      "p_mann_whitney": 0.6184,
+      "g_hedges": 0.1821
+    },
+    {
+      "variable": "beca",
+      "grupo_a": "Si",
+      "n_a": 17,
+      "media_a": 3.8686,
+      "grupo_b": "No",
+      "n_b": 7,
+      "media_b": 3.4836,
+      "diferencia": 0.385,
+      "p_welch": 0.1943,
+      "p_mann_whitney": 0.1925,
+      "g_hedges": 0.5884
+    }
+  ],
+  "relaciones": {
+    "promedio": {
+      "personas": 23,
+      "covarianza": 0.601562043653498,
+      "pearson": 0.2017836637067305,
+      "p_pearson": 0.35585027967025923,
+      "spearman": 0.3185123323007186,
+      "p_spearman": 0.1385423623193116
+    },
+    "edad": {
+      "personas": 24,
+      "covarianza": 0.03285633968729917,
+      "pearson": 0.033992029998095766,
+      "p_pearson": 0.8747077136151282,
+      "spearman": 0.11845110029643618,
+      "p_spearman": 0.5814565250327282
+    }
+  },
+  "preguntas_mas_bajas": [
+    {
+      "pregunta": 18,
+      "inversa": false,
+      "promedio": 2.71,
+      "desviacion": 1.33
+    },
+    {
+      "pregunta": 5,
+      "inversa": true,
+      "promedio": 2.96,
+      "desviacion": 1.23
+    },
+    {
+      "pregunta": 4,
+      "inversa": false,
+      "promedio": 3.17,
+      "desviacion": 1.27
+    },
+    {
+      "pregunta": 26,
+      "inversa": false,
+      "promedio": 3.25,
+      "desviacion": 1.07
+    }
+  ],
+  "preguntas_mas_altas": [
+    {
+      "pregunta": 20,
+      "inversa": false,
+      "promedio": 4.29,
+      "desviacion": 1.16
+    },
+    {
+      "pregunta": 7,
+      "inversa": false,
+      "promedio": 4.46,
+      "desviacion": 1.35
+    },
+    {
+      "pregunta": 16,
+      "inversa": false,
+      "promedio": 4.5,
+      "desviacion": 1.18
+    },
+    {
+      "pregunta": 11,
+      "inversa": false,
+      "promedio": 4.75,
+      "desviacion": 1.26
+    }
+  ]
+}

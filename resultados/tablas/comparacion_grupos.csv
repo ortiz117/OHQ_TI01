@@ -1,0 +1,4 @@
+variable,grupo_a,n_a,media_a,grupo_b,n_b,media_b,diferencia,p_welch,p_mann_whitney,g_hedges
+genero,Femenino,6,3.569,Masculino,18,3.8188,-0.2498,0.3429,0.3677,-0.3723
+trabaja,Si,10,3.8283,No,14,3.7049,0.1235,0.6462,0.6184,0.1821
+beca,Si,17,3.8686,No,7,3.4836,0.385,0.1943,0.1925,0.5884
